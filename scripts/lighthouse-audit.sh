@@ -6,11 +6,11 @@ set -euo pipefail
 #   ./scripts/lighthouse-audit.sh mobile
 #   ./scripts/lighthouse-audit.sh desktop
 # Optional env vars:
-#   LH_URL        Target URL (default: https://rexford-cc-website.pages.dev/)
+#   LH_URL        Target URL (default: https://rexford-cc-website-ek3.pages.dev/)
 #   LH_OUTPUT_DIR Output folder (default: output/lighthouse)
 
 MODE="${1:-mobile}"
-TARGET_URL="${LH_URL:-https://rexford-cc-website.pages.dev/}"
+TARGET_URL="${LH_URL:-https://rexford-cc-website-ek3.pages.dev/}"
 OUTPUT_DIR="${LH_OUTPUT_DIR:-output/lighthouse}"
 
 case "$MODE" in

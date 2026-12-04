@@ -166,7 +166,7 @@ Worker config values (`worker/wrangler.toml`):
 
 Current testing status:
 - Worker is temporarily deployed on workers.dev:
-  - `https://rexford-inquiry-worker.joe5saia.workers.dev/inquiry`
+  - `https://rexford-inquiry-worker.joe-9a0.workers.dev/inquiry`
 - `hugo.toml` currently points `params.formEndpoint` to that workers.dev URL.
 
 ## Deployment (Cloudflare Pages)

@@ -7,7 +7,7 @@ This guide fixes the current form failure and gets production routing ready.
 - Email delivery fails with:
   - `email from rexfordcommercialcapital.com not allowed because domain was not found`
 - Worker is currently running in test mode on:
-  - `https://rexford-inquiry-worker.joe5saia.workers.dev/inquiry`
+  - `https://rexford-inquiry-worker.joe-9a0.workers.dev/inquiry`
 
 ## Goal
 1. Keep testing working now (workers.dev).

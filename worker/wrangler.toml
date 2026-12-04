@@ -15,7 +15,7 @@ enabled = true
 [[d1_databases]]
 binding = "INQUIRY_DB"
 database_name = "rexford-inquiries"
-database_id = "b9d1c8da-849f-45c7-9d27-d615ea3e4293"
+database_id = "4e10cc70-8f0c-46f2-9cac-9cf4b1d0b7e2"
 migrations_dir = "migrations"
 
 [[send_email]]
@@ -24,7 +24,7 @@ name = "INQUIRY_EMAIL"
 [vars]
 MAIL_TO = "webleads@rexfordcc.com"
 MAIL_FROM = "website@rexfordcommercialcapital.com"
-ALLOWED_ORIGINS = "https://rexfordcommercialcapital.com,https://www.rexfordcommercialcapital.com,https://rexfordcc.com,https://www.rexfordcc.com,https://rexford-cc-website.pages.dev,http://localhost:1313,https://rexfordfleetfinance.com,https://www.rexfordfleetfinance.com,https://rexfordequipmentfinance.com,https://www.rexfordequipmentfinance.com,https://rexfordpropertyfinance.com,https://www.rexfordpropertyfinance.com,https://rexfordfundingpros.com,https://www.rexfordfundingpros.com,https://rexfordlendinggroup.com,https://www.rexfordlendinggroup.com"
+ALLOWED_ORIGINS = "https://rexfordcommercialcapital.com,https://www.rexfordcommercialcapital.com,https://rexfordcc.com,https://www.rexfordcc.com,https://rexford-cc-website.pages.dev,https://rexford-cc-website-ek3.pages.dev,http://localhost:1313,https://rexfordfleetfinance.com,https://www.rexfordfleetfinance.com,https://rexfordequipmentfinance.com,https://www.rexfordequipmentfinance.com,https://rexfordpropertyfinance.com,https://www.rexfordpropertyfinance.com,https://rexfordfundingpros.com,https://www.rexfordfundingpros.com,https://rexfordlendinggroup.com,https://www.rexfordlendinggroup.com"
 THANK_YOU_URL = "https://rexfordcommercialcapital.com/thank-you/"
 ATTIO_LIST_ID = "4ad14cf6-ce4c-4026-bb95-0fdb8c1a7134"
 # TURNSTILE_SECRET_KEY and ATTIO_API_KEY are intentionally managed as Wrangler secrets, not as plain text vars.
