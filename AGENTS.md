@@ -77,11 +77,10 @@
 - **Query recent submissions in remote D1**:
   ```sh
   npx wrangler d1 execute rexford-inquiries --config worker/wrangler.toml --remote \
-    --command "SELECT id, first_name, last_name, email_status, email_error, attio_sync_status, attio_sync_error, submitted_at FROM inquiries ORDER BY submitted_at DESC LIMIT 5;"
+    --command "SELECT id, first_name, last_name, email_status, email_error, submitted_at FROM inquiries ORDER BY submitted_at DESC LIMIT 5;"
   ```
 - **Key fields to check**:
   - `email_status`: should be `sent`; `failed` means email delivery failed (check `email_error`).
-  - `attio_sync_status`: should be `success`; `failed` means CRM sync failed (check `attio_sync_error`).
 - **Common email errors and fixes**:
   - `"domain was not found"` → `MAIL_FROM` domain lacks Cloudflare Email Routing; enable it in the CF dashboard.
   - `"destination address is not a verified address"` → `MAIL_TO` address must be added and verified in CF Email Routing → Destination addresses.
